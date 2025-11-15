@@ -1,0 +1,9 @@
+[Unit]
+Description=Reboot Scheduling.
+
+[Timer]
+OnCalendar=Mon *-*-* 00:00:00
+Unit=reboot.target
+
+[Install]
+WantedBy=timers.target
