@@ -24,12 +24,10 @@ sudo raspi-config
 # Update system and install dependencies
 sudo apt update
 sudo apt -y upgrade
-sudo apt -y install systemd-resolved
 
 # Network
 sudo disable NetworkManager.service
 sudo systemctl enable systemd-networkd.service
-sudo systemctl enable systemd-resolved.service
 
 # Schedule weekly reboot
 sudo systemctl enable reboot.timer
